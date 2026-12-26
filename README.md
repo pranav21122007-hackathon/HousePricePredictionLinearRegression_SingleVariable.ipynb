@@ -1,4 +1,4 @@
-# Land Price Prediction using Linear Regression
+# House Price Prediction using Linear Regression
 
 This repository contains a simple machine learning project that predicts land prices based on their area (in square feet) using a Simple Linear Regression model.
 
