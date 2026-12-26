@@ -1,6 +1,6 @@
 # House Price Prediction using Linear Regression
 
-This repository contains a simple machine learning project that predicts land prices based on their area (in square feet) using a Simple Linear Regression model.
+This repository contains a simple machine learning project that predicts house prices based on their area (in square feet) using a Simple Linear Regression model.
 
 ## Table of Contents
 - [Project Overview](#project-overview)
@@ -11,7 +11,7 @@ This repository contains a simple machine learning project that predicts land pr
 - [Results](#results)
 
 ## Project Overview
-Predicting real estate and land prices is a fundamental problem in economics and predictive modeling. This project implements a **Simple Linear Regression** model using Python's `scikit-learn` library to learn the relationship between a single independent variable (Area in SqFt) and a dependent variable (Price).
+Predicting house prices is a fundamental problem in economics and predictive modeling. This project implements a **Simple Linear Regression** model using Python's `scikit-learn` library to learn the relationship between a single independent variable (Area in SqFt) and a dependent variable (Price).
 
 ## Dataset
 The dataset (`dataset.csv`) contains two primary columns:
